@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">VYCHAT</string>
+    <string name="title_activity_main">VYCHAT</string>
+    <string name="package_name">com.vychat.app</string>
+    <string name="custom_url_scheme">com.vychat.app</string>
+</resources>
